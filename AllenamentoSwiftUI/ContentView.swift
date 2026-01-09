@@ -9,16 +9,40 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ZStack{
+            // BACKGROUND
+            VStack{
+                // Immagine
+                // Titolo
+                // Conersione valuta
+                HStack{
+                    // Comparatore sinistra
+                    VStack{
+                        
+                    }
+                    // Segno uguale
+                    // Comparatore destra
+                    
+                }
+                // Info Buttonm
+            }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
 }
+
+
+
+// Elemento 1 Immagine
+// Elemento 2 titolo
+// Elemento 3 le due label della conversione con titolo
+// Elemento 4 Info , icona piccola in basso a destra
+// Sfondo zstack
+
+
+//struct imageTop: View {
+//    
+//}
